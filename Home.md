@@ -1,4 +1,9 @@
 Welcome to the secondary-analysis wiki!
 
-# Functional Specs
-[Analysis Use Cases](https://docs.google.com/document/d/1AbhEPvU824K__UgQrLzexoTzo4cNkOTQhnuE2HyVFWk/edit?usp=sharing)
+# Meeting Agendas
+
+The Agendas for all meetings are found at: [Meeting Agendas](https://docs.google.com/document/d/1eA6MiyvCYCKuGvBxKiWgMVO-uh-xPqloxRUgQRS8tQA/edit#heading=h.z4ypzdjo7001)
+
+# Design Documents
+
+Our current design document (including Guiding Principles, Onboarding Process, Infrastructure diagrams, Functional Use Cases) can be found at: [Analysis Use Cases](https://docs.google.com/document/d/1_VgySxINPbUsI0w-Gr4fV4DrHRSwdbCMf7b5sCB18uQ/edit)
