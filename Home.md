@@ -2,6 +2,9 @@ Welcome to the secondary-analysis wiki!
 
 # Get Connected with Slack
 
+
+Join the HCA slack channel [#secondary-analysis](https://humancellatlas.slack.com/messages/secondary-analysis)
+
 # You are Welcome to Attend the Meetings
 
 We meet Wednesdays at 9am PDT / 12noon EDT / 5pm BST / 6pm CEST .
