@@ -1,4 +1,4 @@
-Welcome to the secondary-analysis wiki!
+Welcome to the secondary-analysis wiki! You are stepping into the "green Box" of the HCA data coordination platform. We are creating infrastructure and thinking deeply about analysis pipelines. Please join the conversation!
 
 # Get Connected with Slack
 
