@@ -8,7 +8,7 @@ We meet Wednesdays at 9am PDT / 12noon EDT / 5pm BST / 6pm CEST .
 
 Our Google meeting link is: [meet.google.com/puz-mhdh-dat](https://meet.google.com/puz-mhdh-dat)
 
-The Agendas for all meetings are found at: [Meeting Agendas](https://docs.google.com/document/d/1eA6MiyvCYCKuGvBxKiWgMVO-uh-xPqloxRUgQRS8tQA/edit#heading=h.z4ypzdjo7001)
+The agendas for all meetings are found at: [Meeting Agendas](https://docs.google.com/document/d/1eA6MiyvCYCKuGvBxKiWgMVO-uh-xPqloxRUgQRS8tQA/edit#heading=h.z4ypzdjo7001)
 
 # Design Documents
 
