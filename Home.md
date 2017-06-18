@@ -3,6 +3,7 @@ Welcome to the secondary-analysis wiki!
 # Get Connected with Slack
 
 Join the HCA slack community [instructions here](https://github.com/HumanCellAtlas/wiki/wiki)
+
 Join the HCA slack channel [#secondary-analysis](https://humancellatlas.slack.com/messages/secondary-analysis)
 
 # You are Welcome to Attend the Meetings
